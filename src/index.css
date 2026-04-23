@@ -16,7 +16,7 @@
     --color-bdim: 217 59% 27%;       /* #1D3A6E */
     --color-text: 218 50% 94%;       /* #E8EEF8 */
     --color-muted: 215 41% 47%;      /* #4A6FA5 */
-    --color-dimmed: 215 47% 20%;     /* #1A2E4A */
+    --color-dimmed: 215 30% 40%;     /* Lighter dimmed text */
 
     --background: var(--color-bg);
     --foreground: var(--color-text);

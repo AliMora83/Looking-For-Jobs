@@ -14,10 +14,10 @@ const TopPicks = () => {
         >
           Najia-Os recommends
           <br />
-          these three. Seriously.
+          these three.
         </h2>
         <p className="mt-3 font-light text-[15px] text-brandmuted max-w-[560px]">
-          Not sponsored. Not random. These are the platforms Najia-Os actually believes in — ranked by real results for real people.
+          Not random. Chosen based on real results for real people.
         </p>
       </div>
 

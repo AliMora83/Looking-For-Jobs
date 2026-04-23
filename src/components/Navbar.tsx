@@ -21,13 +21,12 @@ const Navbar = () => {
 
         {/* CTA */}
         <a
-          href="https://links.namka.cloud"
-          target="_blank"
+          href="mailto:contact@namka.cloud"
           rel="noopener noreferrer"
-          aria-label="Follow Najia-Os on social media"
+          aria-label="Email Us"
           className="inline-flex items-center gap-1.5 px-4 py-2 rounded-[20px] bg-bdim border border-brandborder2 text-brandmuted text-[13px] font-medium hover:border-brandblue hover:text-brandblue2 transition-colors"
         >
-          Follow Najia-Os
+          Email us
           <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
         </a>
       </div>
