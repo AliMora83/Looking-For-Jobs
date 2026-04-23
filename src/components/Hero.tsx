@@ -105,7 +105,7 @@ const Hero = () => {
             <div
               key={p.label}
               aria-hidden="true"
-              className="absolute bg-brandcard border border-brandborder2 rounded-[20px] text-brandblue2 font-medium text-[11px] px-3 py-1.5 animate-float-pill whitespace-nowrap"
+              className="absolute z-10 bg-brandcard border border-brandborder2 rounded-[20px] text-brandblue2 font-medium text-[11px] px-3 py-1.5 animate-float-pill whitespace-nowrap"
               style={{
                 ...p.style,
                 animationDuration: p.duration,
