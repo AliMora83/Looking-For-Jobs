@@ -22,7 +22,7 @@ const Hero = () => {
           <div className="flex items-center gap-3 animate-fade-up" style={{ animationDelay: "0s" }}>
             <span className="block w-7 h-px bg-brandblue" aria-hidden="true" />
             <span className="text-[11px] font-medium text-brandblue uppercase tracking-[0.12em]">
-              Remote Work &amp; Careers
+              Looking For… Jobs
             </span>
           </div>
 
@@ -43,7 +43,7 @@ const Hero = () => {
             className="font-light text-[16px] text-brandmuted leading-[1.7] max-w-[480px] animate-fade-up"
             style={{ animationDelay: "0.1s" }}
           >
-            <span className="font-medium text-brandtext">Najia-Os</span> curates the platforms that actually deliver — remote work, freelance gigs, and roles that don&apos;t make you doom-scroll a job board for hours.
+            <span className="font-medium text-brandtext">Looking For… Jobs</span> curates the platforms that actually deliver — remote work, freelance gigs, and roles that don&apos;t make you doom-scroll a job board for hours. Hand-picked by <span className="font-medium text-brandtext">Najia-Os</span>.
           </p>
 
           <div className="flex flex-wrap items-center gap-3 animate-fade-up" style={{ animationDelay: "0.15s" }}>
@@ -63,7 +63,7 @@ const Hero = () => {
 
           <div className="flex items-center gap-2 animate-fade-up" style={{ animationDelay: "0.2s" }}>
             <span className="w-1.5 h-1.5 rounded-full bg-brandblue" aria-hidden="true" />
-            <span className="text-[12px] text-dimmed">Free · No signup · Global job platforms</span>
+            <span className="text-[12px] text-dimmed">Free · No signup · Curated for job seekers</span>
           </div>
         </div>
 
@@ -89,7 +89,7 @@ const Hero = () => {
           <div className="relative z-[1] w-full h-full rounded-[24px] overflow-hidden border border-brandborder2 bg-brandcard">
             <img
               src={najiaPortrait}
-              alt="Najia-Os — digital model and career guide"
+              alt="Najia-Os — creator behind Looking For… Jobs"
               width={340}
               height={420}
               className="w-full h-full object-cover object-[center_top]"
@@ -97,7 +97,7 @@ const Hero = () => {
           </div>
           {/* Label pill */}
           <div className="absolute -bottom-[18px] left-1/2 -translate-x-1/2 bg-brandblue text-white font-semibold text-[12px] px-5 py-2 rounded-[20px] z-[2] whitespace-nowrap">
-            Najia-Os · Jobs Agent
+            Curated by Najia-Os
           </div>
 
           {/* Floating job pills */}

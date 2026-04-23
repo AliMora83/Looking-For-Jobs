@@ -11,7 +11,7 @@ const About = () => {
           <div className="hidden min-[900px]:block w-[200px] h-[260px] rounded-[20px] overflow-hidden border border-brandborder2">
             <img
               src={najiaPortrait}
-              alt="Najia-Os — digital model and career guide"
+              alt="Najia-Os — creator behind Looking For… Jobs"
               width={200}
               height={260}
               className="w-full h-full object-cover object-[center_top]"
@@ -22,7 +22,7 @@ const About = () => {
           {/* Text */}
           <div>
             <div className="text-[11px] font-medium text-brandblue uppercase tracking-[0.1em] mb-3">
-              About Najia-Os
+              The creator
             </div>
             <blockquote
               className="font-display font-semibold italic text-brandtext mb-5"
@@ -31,8 +31,11 @@ const About = () => {
               The job is out there —{" "}
               <span className="not-italic text-brandblue2">stop looking in the wrong places.</span>
             </blockquote>
-            <p className="font-light text-[14px] text-brandmuted leading-[1.7] max-w-[520px] mb-6">
-              Najia-Os is a digital model and career guide living at the intersection of fashion, work, and digital culture. Knowledgeable friend energy, never corporate speak. The picks here are the same ones recommended to friends DMing for advice.
+            <p className="font-light text-[14px] text-brandmuted leading-[1.7] max-w-[560px] mb-4">
+              <span className="font-medium text-brandtext">Looking For… Jobs</span> is part of the <span className="italic">Looking For…</span> ecosystem — a series of curated funnels for people searching for something specific.
+            </p>
+            <p className="font-light text-[14px] text-brandmuted leading-[1.7] max-w-[560px] mb-6">
+              <span className="font-medium text-brandtext">Najia-Os</span> is the creator behind this one. A digital personality living at the intersection of fashion, work, and digital culture — here, she curates the job platforms worth your time. Knowledgeable-friend energy, never corporate speak.
             </p>
             <div className="flex flex-wrap gap-2.5">
               {socials.map((s) => (
