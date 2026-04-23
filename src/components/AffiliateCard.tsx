@@ -5,7 +5,7 @@ interface Props {
 }
 
 const AffiliateCard = ({ affiliate }: Props) => {
-  const { emoji, name, tagline, commission, badge, badgeStyle, url, cta } = affiliate;
+  const { emoji, name, tagline, benefit, badge, badgeStyle, url, cta } = affiliate;
 
   return (
     <a
@@ -47,7 +47,7 @@ const AffiliateCard = ({ affiliate }: Props) => {
       </p>
 
       <div className="text-[11px] font-semibold text-brandblue2 uppercase tracking-[0.05em] mb-4">
-        {commission}
+        {benefit}
       </div>
 
       <span className="block w-full text-center bg-brandblue text-white font-semibold text-[13px] py-3 px-4 rounded-lg group-hover:bg-[#2563EB] transition-colors">

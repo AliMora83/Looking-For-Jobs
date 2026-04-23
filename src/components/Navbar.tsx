@@ -5,12 +5,11 @@ const Navbar = () => {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-bg/80 backdrop-blur-md border-b border-brandborder">
       <div className="flex items-center justify-between px-6 md:px-12 py-[22px]">
         {/* Logo */}
-        <a href="#" className="flex items-center gap-2" aria-label="Najia-Os jobs home">
+        <a href="#" className="flex items-center gap-2" aria-label="Looking For… Jobs — home">
           <span className="w-2 h-2 rounded-full bg-brandblue animate-pulse-dot" aria-hidden="true" />
           <span className="font-display font-bold text-[22px] text-brandtext leading-none">
-            Najia<span className="italic text-brandblue">-Os</span>
+            Looking For…<span className="italic text-brandblue"> Jobs</span>
           </span>
-          <span className="font-sans font-light text-brandmuted text-[14px] ml-1">· jobs</span>
         </a>
 
         {/* Centre links — desktop only */}
@@ -26,7 +25,7 @@ const Navbar = () => {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Follow Najia-Os on social media"
-          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-[20px] bg-bdim border border-brandblue text-brandblue2 text-[13px] font-medium hover:bg-brandblue/20 transition-colors"
+          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-[20px] bg-bdim border border-brandborder2 text-brandmuted text-[13px] font-medium hover:border-brandblue hover:text-brandblue2 transition-colors"
         >
           Follow Najia-Os
           <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
